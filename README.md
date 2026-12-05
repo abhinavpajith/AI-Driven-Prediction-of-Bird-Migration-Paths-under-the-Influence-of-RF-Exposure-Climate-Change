@@ -61,6 +61,9 @@ If you're interested in bird behaviour, geospatial analysis, environmental resea
 
 `Python` `Pandas` `NumPy` `Matplotlib` `Cartopy` `Geospatial Analysis`
 
+!apt-get -qq install python-cartopy python3-cartopy
+import cartopy
+
 
 ### The takeaway
 
@@ -92,6 +95,3 @@ flowchart TD
     H --> I["🌍 Migration Trajectory Maps"]
     I --> J["Research & Further Investigation"]
 
-
-## !apt-get -qq install python-cartopy python3-cartopy
-import cartopy
