@@ -18,11 +18,11 @@ A few discovery episodes, a lot of questions, and one curiosity later - this pro
 
 I started investigating bird movement data and turned raw geographical observations into something we could actually understand.
 
-- ** Migration Tracking:** Plotted latitude and longitude coordinates to visualize individual bird trajectories and compare their movement patterns.
-- ** Speed Analysis:** Studied 2D flight-speed distributions to understand variations in movement.
-- ** Time Analysis:** Converted timestamps into elapsed travel time to explore how movement progresses over time.
-- ** Daily Movement:** Calculated daily mean speeds to observe changes in activity.
-- ** Geospatial Mapping:** Used Cartopy and geographical projections to visualize bird trajectories against actual geographical features.
+- **Migration Tracking:** Plotted latitude and longitude coordinates to visualize individual bird trajectories and compare their movement patterns.
+- **Speed Analysis:** Studied 2D flight-speed distributions to understand variations in movement.
+- **Time Analysis:** Converted timestamps into elapsed travel time to explore how movement progresses over time.
+- **Daily Movement:** Calculated daily mean speeds to observe changes in activity.
+- **Geospatial Mapping:** Used Cartopy and geographical projections to visualize bird trajectories against actual geographical features.
 
 ### Why this approach?
 
