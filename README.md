@@ -91,3 +91,7 @@ flowchart TD
 
     H --> I["🌍 Migration Trajectory Maps"]
     I --> J["Research & Further Investigation"]
+
+
+## !apt-get -qq install python-cartopy python3-cartopy
+import cartopy
