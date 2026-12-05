@@ -1,8 +1,8 @@
-# 🐦 Bird Migration Tracking & Geospatial Analysis
+# Bird Migration Tracking & Geospatial Analysis
 
 *Ever wondered how birds travel across countries without Google Maps? I did too.*
 
-### 💭 How did this begin?
+###  How did this begin?
 
 It started with a random conversation.
 
@@ -12,31 +12,31 @@ I started wondering...
 
 We've developed the ability to multitask, recognize threats, adapt to changing environments, and navigate complex situations. But how do birds perceive and respond to the world around them?
 
-A few discovery episodes, a lot of questions, and one curiosity later — this project began!
+A few discovery episodes, a lot of questions, and one curiosity later - this project began!
 
 ### 🔬 What did I actually do?
 
 I started investigating bird movement data and turned raw geographical observations into something we could actually understand.
 
-- **📍 Migration Tracking:** Plotted latitude and longitude coordinates to visualize individual bird trajectories and compare their movement patterns.
-- **⚡ Speed Analysis:** Studied 2D flight-speed distributions to understand variations in movement.
-- **⏳ Time Analysis:** Converted timestamps into elapsed travel time to explore how movement progresses over time.
-- **📊 Daily Movement:** Calculated daily mean speeds to observe changes in activity.
-- **🌍 Geospatial Mapping:** Used Cartopy and geographical projections to visualize bird trajectories against actual geographical features.
+- ** Migration Tracking:** Plotted latitude and longitude coordinates to visualize individual bird trajectories and compare their movement patterns.
+- ** Speed Analysis:** Studied 2D flight-speed distributions to understand variations in movement.
+- ** Time Analysis:** Converted timestamps into elapsed travel time to explore how movement progresses over time.
+- ** Daily Movement:** Calculated daily mean speeds to observe changes in activity.
+- ** Geospatial Mapping:** Used Cartopy and geographical projections to visualize bird trajectories against actual geographical features.
 
-### 🤔 Why this approach?
+### Why this approach?
 
 I wanted to connect traditional geographical tracking with a modern environmental question.
 
 Location, speed, time, and movement patterns provide a starting point for understanding migration behaviour. Visualizing these parameters helps us investigate where birds travel and how their movement changes.
 
-### 🏆 What came out of it?
+### What came out of it?
 
 A visualization of bird migration trajectories, movement patterns, and geographical routes.
 
 More importantly, this work was **published at COACONS 2025!** 🎓
 
-### 🌱 Where can this go next?
+### Where can this go next?
 
 Here's where things get interesting.
 
@@ -57,20 +57,20 @@ Different birds have different behavioural and biological patterns. There's plen
 
 If you're interested in bird behaviour, geospatial analysis, environmental research, or AI/ML applications, let's connect and explore what we can discover together!
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 `Python` `Pandas` `NumPy` `Matplotlib` `Cartopy` `Geospatial Analysis`
 
 
-### 🔗 The takeaway
+### The takeaway
 
 Started with a random conversation. Ended up tracking birds across geographical coordinates and publishing research.
 
 Sometimes, questioning something that sounds completely random is a pretty good way to start engineering something meaningful.
 
-**Stay curious. Keep questioning. Keep exploring.** 🚀
+**Stay curious. Keep questioning. Keep exploring.** 
 
-## 🔄 How does it work?
+## How does it work?
 
 The journey from raw bird-tracking data to geographical migration maps:
 
